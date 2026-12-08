@@ -35,12 +35,12 @@ I ran failure analysis on field failures, built test rigs, and added verificatio
 #### Activity across all repos
 
 <!-- STATS:START -->
-**1,064 commits in the last 12 months.** The count covers the 30 repos I own, public and private.
+**1,079 commits in the last 12 months.** The count covers the 30 repos I own, public and private.
 
 | Project | Commits (12 mo) | Last commit |
 |---|---:|---|
-| Limnal Research | 734 | 2026-11-30 |
-| TPO Watch | 134 | 2026-11-21 |
+| Limnal Research | 737 | 2026-12-07 |
+| TPO Watch | 146 | 2026-12-07 |
 | Lineup | 59 | 2026-06-02 |
 | Rent Facts | 54 | 2026-08-17 |
 | Sisturn | 9 | 2026-06-11 |
@@ -48,7 +48,7 @@ I ran failure analysis on field failures, built test rigs, and added verificatio
 
 Languages in the repos I committed to, by amount of code: TypeScript 50% · Python 40% · HTML 3% · PLpgSQL 3% · JavaScript 2% · CSS 2%
 
-_Updated Dec 01, 2026 by a GitHub Action. It counts commits and languages, and it publishes only the totals above._
+_Updated Dec 08, 2026 by a GitHub Action. It counts commits and languages, and it publishes only the totals above._
 <!-- STATS:END -->
 
 ---
